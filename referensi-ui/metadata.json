@@ -1,0 +1,6 @@
+{
+  "name": "Ikan Asap Nusa Pesisir",
+  "description": "Kuliner ikan asap tradisional khas Dusun Tuing, Kecamatan Riau Silip, Kabupaten Bangka dengan pemesanan geospasial dan pelacakan kurir real-time.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
